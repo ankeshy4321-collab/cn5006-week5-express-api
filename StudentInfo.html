@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Student Details - Ankesh Yadav</title>
+  <style>
+    body { font-family: Verdana, sans-serif; background: #eef3f8; }
+    form { width: 380px; margin: 40px auto; background: #fff; padding: 22px 28px; border-top: 6px solid #1f3864; border-radius: 6px; }
+    h2 { color: #1f3864; margin-top: 0; }
+    label.box { display: block; margin: 10px 0 4px; font-weight: bold; }
+    input[type=text], input[type=email] { width: 100%; padding: 6px; box-sizing: border-box; }
+    button { margin-top: 16px; background: #1f3864; color: #fff; border: 0; padding: 8px 18px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <form action="/submit-data" method="post">
+    <h2>Student Details</h2>
+    <label class="box">First name</label><input name="firstName" type="text" />
+    <label class="box">Last name</label><input name="lastName" type="text" />
+    <label class="box">Email</label><input name="email" type="email" />
+    <label class="box">Age</label><input name="myAge" type="text" />
+    <label class="box">Gender</label>
+    <input type="radio" name="gender" value="male" id="m"><label for="m">Male</label>
+    <input type="radio" name="gender" value="female" id="f"><label for="f">Female</label>
+    <input type="radio" name="gender" value="other" id="o"><label for="o">Other</label>
+    <label class="box">Qualifications</label>
+    <input type="checkbox" name="Qual" value="GCSE"> GCSE<br>
+    <input type="checkbox" name="Qual" value="A-level"> A-level<br>
+    <input type="checkbox" name="Qual" value="HND"> HND / Level 5<br>
+    <input type="checkbox" name="Qual" value="B.Sc"> Bachelor degree / Level 6<br>
+    <input type="checkbox" name="Qual" value="Master Degree"> Master degree / Level 7<br>
+    <button type="submit">Send details</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Ankesh Yadav",  "course": "BSc Computing",        "year": 2 },
+  { "id": 2, "name": "Rubina Magar",  "course": "BSc Cyber Security",   "year": 1 },
+  { "id": 3, "name": "Tom Fletcher",  "course": "BSc Software Engineering", "year": 3 }
+]
